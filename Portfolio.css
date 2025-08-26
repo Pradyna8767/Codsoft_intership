@@ -512,3 +512,37 @@ html,
 body {
     overflow: hidden;
 }
+
+@media screen and (max-width: 1024px) {
+    /* Tablet */
+    .navbar {
+        padding: 16px 5%;
+    }
+    .home-info h1 {
+        font-size: 36px;
+    }
+    .home-info h2 {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /*Mobile*/
+    .navbar ul {
+        display: none;
+    }
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+    .home-info h1 {
+        font-size: 32px;
+    }
+    .home-info h2 {
+        font-size: 20px;
+    }
+    .home-img {
+        width: 250px;
+        height: 250px;
+    }
+}
